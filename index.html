@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Creative Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>DevJournal</h1>
+    <p>Thoughts, tutorials & daily learning</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Blog Card -->
+    <article class="blog-card">
+      <span class="tag">Web Development</span>
+      <h2>Building a Simple Blog Page</h2>
+
+      <div class="meta">
+        <span>✍️ Admin</span>
+        <span>📅 Feb 2026</span>
+        <span>⏱️ 3 min read</span>
+      </div>
+
+      <p>
+        A blog page is one of the most common features in modern web applications.
+        It allows users to read content, share opinions, and interact with authors.
+      </p>
+
+      <p>
+        In this example, we focus on creating a clean and readable UI using proper
+        alignment, spacing, and typography without using frameworks.
+      </p>
+
+      <blockquote>
+        “Good UI is invisible — it lets content speak.”
+      </blockquote>
+
+      <p>
+        Below this blog, you can leave your thoughts using the comment section.
+      </p>
+    </article>
+
+    <!-- Comments -->
+    <section class="comments-card">
+      <h3>💬 Comments</h3>
+
+      <form id="commentForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <textarea id="comment" rows="4" placeholder="Write your comment..." required></textarea>
+        <button type="submit">Post Comment</button>
+      </form>
+
+      <div id="commentList"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    © 2026 DevJournal • Built with ❤️ using HTML, CSS & JS
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
